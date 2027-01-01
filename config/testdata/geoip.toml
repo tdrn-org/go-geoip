@@ -1,0 +1,15 @@
+provider = "none"
+cache = ""
+
+[mapping]
+"10.0.0.0/8" = "1.2.3.4"
+"192.168.0.0/16" = "4.3.2.4"
+
+[maxminddb]
+file = "./GeoLite2-City.mmdb"
+
+[maxmind]
+url = "https://geolite.info"
+username = "user"
+password = "secret"
+
